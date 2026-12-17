@@ -92,3 +92,15 @@ Breadcrumbs is an active project exploring how privacy-first digital check-ins, 
 Rather than continuously monitoring people, Breadcrumbs focuses on a simple question:
 
 *If somebody misses a check-in, what information would help others understand where they were, what they were doing, and where to start looking?*
+
+## Live Links
+
+- **Live App:** [breadcrumbs.joannestocks.com](https://breadcrumbs.joannestocks.com)
+- **About & Walkthrough:** [breadcrumbs.joannestocks.com/about](https://breadcrumbs.joannestocks.com/about)
+
+## Screenshots
+
+| Step 1 — Set Up | Step 2 — Active Session | Step 3 — Dossier Preview |
+| :---: | :---: | :---: |
+| ![Breadcrumbs Set Up screen with trusted contacts](./screenshots/about-setup.png) | ![Active Breadcrumbs session with countdown and quick actions](./screenshots/about-session.png) | ![Sample released emergency dossier timeline](./screenshots/about-dossier.png) |
+| Configure trusted contacts and privacy preferences before heading out. | Start a timed safety session, leave crumbs, or check in safely. | If a timer expires, a curated evidence dossier is released to your contact. |
