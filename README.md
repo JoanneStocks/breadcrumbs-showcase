@@ -14,6 +14,18 @@ Breadcrumbs creates a temporary digital vault containing locations, photographs,
 
 The result is a practical breadcrumb trail that helps others understand where the user was, what they were doing, and what information was known before contact was lost.
 
+## Live Links
+
+- **Live App:** [breadcrumbs.joannestocks.com](https://breadcrumbs.joannestocks.com)
+- **About & Walkthrough:** [breadcrumbs.joannestocks.com/about](https://breadcrumbs.joannestocks.com/about)
+
+## Screenshots
+
+| Step 1 — Set Up | Step 2 — Active Session | Step 3 — Dossier Preview |
+| :---: | :---: | :---: |
+| ![Breadcrumbs Set Up screen with trusted contacts](https://raw.githubusercontent.com/JoanneStocks/breadcrumbs-showcase/main/screenshots/about-setup.png) | ![Active Breadcrumbs session with countdown and quick actions](https://raw.githubusercontent.com/JoanneStocks/breadcrumbs-showcase/main/screenshots/about-session.png) | ![Sample released emergency dossier timeline](https://raw.githubusercontent.com/JoanneStocks/breadcrumbs-showcase/main/screenshots/about-dossier.png) |
+| Configure trusted contacts and privacy preferences before heading out. | Start a timed safety session, leave crumbs, or check in safely. | If a timer expires, a curated evidence dossier is released to your contact. |
+
 ## Why Breadcrumbs Exists
 
 Many everyday activities involve small amounts of risk but do not justify constant monitoring, live location sharing, or contacting someone beforehand.
@@ -92,15 +104,3 @@ Breadcrumbs is an active project exploring how privacy-first digital check-ins, 
 Rather than continuously monitoring people, Breadcrumbs focuses on a simple question:
 
 *If somebody misses a check-in, what information would help others understand where they were, what they were doing, and where to start looking?*
-
-## Live Links
-
-- **Live App:** [breadcrumbs.joannestocks.com](https://breadcrumbs.joannestocks.com)
-- **About & Walkthrough:** [breadcrumbs.joannestocks.com/about](https://breadcrumbs.joannestocks.com/about)
-
-## Screenshots
-
-| Step 1 — Set Up | Step 2 — Active Session | Step 3 — Dossier Preview |
-| :---: | :---: | :---: |
-| ![Breadcrumbs Set Up screen with trusted contacts](./screenshots/about-setup.png) | ![Active Breadcrumbs session with countdown and quick actions](./screenshots/about-session.png) | ![Sample released emergency dossier timeline](./screenshots/about-dossier.png) |
-| Configure trusted contacts and privacy preferences before heading out. | Start a timed safety session, leave crumbs, or check in safely. | If a timer expires, a curated evidence dossier is released to your contact. |
