@@ -19,6 +19,8 @@ The result is a practical breadcrumb trail that helps others understand where th
 - **Live App:** [breadcrumbs.joannestocks.com](https://breadcrumbs.joannestocks.com)
 - **About & Walkthrough:** [breadcrumbs.joannestocks.com/about](https://breadcrumbs.joannestocks.com/about)
 
+> **Note — Invite-Only Preview:** The live app is currently in private beta and limited to pre-registered email addresses while testing continues. You can still explore the [About & Walkthrough](https://breadcrumbs.joannestocks.com/about) and the public [demo dossier](https://breadcrumbs.joannestocks.com/dossier/demo) without signing in.
+
 ## Screenshots
 
 | Step 1 — Set Up | Step 2 — Active Session | Step 3 — Dossier Preview |
