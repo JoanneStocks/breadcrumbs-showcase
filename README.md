@@ -55,7 +55,7 @@ Breadcrumbs gives people a lightweight way to ensure useful information is avail
 - **Solo Traveller:** Exploring an unfamiliar city while travelling alone.
 - **Lone Worker:** Working in a laboratory, workshop, office, or field location outside normal hours.
 - **First Date:** Recording where you are meeting somebody and key details you would want available if you failed to check in.
-- **Remote Evening Trail Run:** Recording a planned route, check-in deadline, and a photograph showing clothing and equipment—even when running through areas with no phone signal.
+- **Remote Evening Trail Run:** Recording a planned route, check-in deadline, and a photograph showing clothing and equipment, even when running through areas with no phone signal.
 
 ## AI-Assisted Breadcrumbs
 
